@@ -1,6 +1,6 @@
 # Composure
 
-Application de bureau Java (Swing) développée avec NetBeans.
+Calculatrice mesure et composantes Java (Swing) développée avec NetBeans.
 
 ## Structure
 
